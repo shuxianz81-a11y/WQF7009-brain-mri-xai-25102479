@@ -16,3 +16,8 @@ Google Colab, PyTorch, matplotlib, numpy, pandas
 
 ## How to run
 Open `Assignment2_Brain_MRI_XAI.ipynb` in Google Colab, run cells sequentially.
+
+## Visualisation Results
+![LRP and Grad-CAM comparison for all brain MRI cases](all_cases_xai_comparison.png)
+*Figure: Side-by-side comparison of LRP and Grad-CAM attribution maps across all test MRI cases*
+
